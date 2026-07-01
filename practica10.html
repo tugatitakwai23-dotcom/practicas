@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Práctica 10</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#ececec;
+}
+
+header{
+background:#34495e;
+color:white;
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.contenedor{
+display:flex;
+width:90%;
+margin:30px auto;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.menu{
+width:230px;
+background:#2c3e50;
+padding:20px;
+}
+
+.menu button{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+background:#3d566e;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.menu button:hover{
+background:#5d7b99;
+}
+
+.contenido{
+flex:1;
+padding:30px;
+}
+
+.seccion{
+display:none;
+}
+
+.seccion.activa{
+display:block;
+}
+
+h2{
+margin-bottom:15px;
+border-bottom:2px solid #999;
+padding-bottom:8px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+text-align:justify;
+}
+
+img{
+width:90%;
+max-width:700px;
+display:block;
+margin:20px auto;
+border:1px solid #999;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+Práctica 10
+</header>
+
+<div class="contenedor">
+
+<div class="menu">
+
+<button onclick="mostrar('explicacion')">
+📄 Explicación
+</button>
+
+<button onclick="mostrar('imagenes')">
+🖼 Evidencias
+</button>
+
+</div>
+
+<div class="contenido">
+
+<div id="explicacion" class="seccion activa">
+
+<h2>Explicación</h2>
+
+<p>
+
+En esta práctica se analizan diferentes ejemplos básicos de JavaScript, como la obtención de la hora del sistema, el uso de bucles <strong>for...of</strong> y <strong>for...in</strong>, y el recorrido de arreglos y cadenas de texto.
+
+<br><br>
+
+<strong>1. Hora, minutos y segundos</strong><br>
+Se utiliza el objeto <strong>Date</strong> para obtener la hora actual del sistema. Luego se formatean los valores agregando un cero si son menores a 10.
+
+<br><br>
+
+<strong>2. Bucle for...of con arreglos</strong><br>
+Recorre un arreglo de coches y muestra cada elemento uno por uno en pantalla.
+
+<br><br>
+
+<strong>3. Bucle for...of con texto</strong><br>
+Permite recorrer cada carácter de una cadena de texto como si fuera un arreglo.
+
+<br><br>
+
+<strong>4. Bucle for...in</strong><br>
+Recorre los índices de un arreglo, permitiendo acceder a cada valor mediante su posición.
+
+<br><br>
+
+<strong>Conclusión:</strong> Estos ejercicios permiten comprender el uso básico de JavaScript para manipular datos, recorrer estructuras y mostrar información dinámica en una página web.
+
+</p>
+
+</div>
+
+<div id="imagenes" class="seccion">
+
+<h2>Evidencias</h2>
+
+<img src="practica10.jpg">
+<img src="practica101.jpg">
+<img src="practica102.jpg">
+<img src="practica103.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+let secciones=document.querySelectorAll(".seccion");
+
+secciones.forEach(function(sec){
+
+sec.classList.remove("activa");
+
+});
+
+document.getElementById(id).classList.add("activa");
+
+}
+
+</script>
+
+</body>
+</html>

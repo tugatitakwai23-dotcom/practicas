@@ -1,0 +1,211 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Práctica 2</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#ececec;
+}
+
+header{
+background:#34495e;
+color:white;
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.contenedor{
+display:flex;
+width:90%;
+margin:30px auto;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.menu{
+width:230px;
+background:#2c3e50;
+padding:20px;
+}
+
+.menu button{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+background:#3d566e;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.menu button:hover{
+background:#5d7b99;
+}
+
+.contenido{
+flex:1;
+padding:30px;
+}
+
+.seccion{
+display:none;
+}
+
+.seccion.activa{
+display:block;
+}
+
+h2{
+margin-bottom:15px;
+border-bottom:2px solid #999;
+padding-bottom:8px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+text-align:justify;
+}
+
+ul{
+margin-left:25px;
+margin-top:15px;
+}
+
+li{
+font-size:18px;
+margin-bottom:10px;
+}
+
+img{
+width:90%;
+max-width:700px;
+display:block;
+margin:20px auto;
+border:1px solid #999;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+Práctica 2
+</header>
+
+<div class="contenedor">
+
+<div class="menu">
+
+<button onclick="mostrar('explicacion')">
+📄 Explicación
+</button>
+
+<button onclick="mostrar('imagenes')">
+🖼 Evidencias
+</button>
+
+</div>
+
+<div class="contenido">
+
+<div id="explicacion" class="seccion activa">
+
+<h2>Explicación</h2>
+
+<p>
+
+En esta práctica se trabaja con la creación y organización de listas utilizando HTML. Las listas permiten presentar información de una forma ordenada y fácil de comprender, siendo uno de los elementos más utilizados dentro del desarrollo web.
+
+<br><br>
+
+La etiqueta <strong>&lt;ol&gt;</strong> permite crear listas ordenadas mostrando automáticamente una numeración para cada elemento, mientras que la etiqueta <strong>&lt;ul&gt;</strong> crea listas no ordenadas utilizando viñetas.
+
+<br><br>
+
+Dentro de ambos tipos de listas se utiliza la etiqueta <strong>&lt;li&gt;</strong>, la cual representa cada elemento individual de la lista.
+
+<br><br>
+
+También se emplean las listas de definición mediante las etiquetas <strong>&lt;dl&gt;</strong>, <strong>&lt;dt&gt;</strong> y <strong>&lt;dd&gt;</strong>, donde <strong>&lt;dl&gt;</strong> define la lista completa, <strong>&lt;dt&gt;</strong> representa el término y <strong>&lt;dd&gt;</strong> contiene la descripción correspondiente.
+
+<br><br>
+
+Estas etiquetas ayudan a organizar información de forma clara, mejorando la presentación y facilitando la lectura para el usuario.
+
+<br><br>
+
+<strong>Objetivo:</strong> Aprender a utilizar correctamente los diferentes tipos de listas que ofrece HTML para organizar información de manera estructurada dentro de una página web.
+
+<br><br>
+
+<strong>Etiquetas utilizadas:</strong>
+
+</p>
+
+<ul>
+<li><strong>&lt;ol&gt;</strong> → Crea listas ordenadas.</li>
+<li><strong>&lt;ul&gt;</strong> → Crea listas con viñetas.</li>
+<li><strong>&lt;li&gt;</strong> → Representa un elemento de la lista.</li>
+<li><strong>&lt;dl&gt;</strong> → Define una lista de definiciones.</li>
+<li><strong>&lt;dt&gt;</strong> → Indica el término.</li>
+<li><strong>&lt;dd&gt;</strong> → Muestra la descripción del término.</li>
+</ul>
+
+<p>
+
+<br>
+
+<strong>Conclusión:</strong> Las listas son herramientas fundamentales dentro de HTML porque permiten organizar el contenido de una página de manera clara y ordenada. Gracias al uso de listas ordenadas, no ordenadas y de definición, es posible presentar información de forma más comprensible, mejorando tanto la estructura del documento como la experiencia del usuario al navegar por el sitio web.
+
+</p>
+
+</div>
+
+<div id="imagenes" class="seccion">
+
+<h2>Evidencias</h2>
+
+<img src="practica2.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+let secciones=document.querySelectorAll(".seccion");
+
+secciones.forEach(function(sec){
+
+sec.classList.remove("activa");
+
+});
+
+document.getElementById(id).classList.add("activa");
+
+}
+
+</script>
+
+</body>
+</html>

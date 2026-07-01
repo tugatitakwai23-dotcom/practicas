@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Práctica 8</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#ececec;
+}
+
+header{
+background:#34495e;
+color:white;
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.contenedor{
+display:flex;
+width:90%;
+margin:30px auto;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.menu{
+width:230px;
+background:#2c3e50;
+padding:20px;
+}
+
+.menu button{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+background:#3d566e;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.menu button:hover{
+background:#5d7b99;
+}
+
+.contenido{
+flex:1;
+padding:30px;
+}
+
+.seccion{
+display:none;
+}
+
+.seccion.activa{
+display:block;
+}
+
+h2{
+margin-bottom:15px;
+border-bottom:2px solid #999;
+padding-bottom:8px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+text-align:justify;
+}
+
+img{
+width:90%;
+max-width:700px;
+display:block;
+margin:20px auto;
+border:1px solid #999;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+Práctica 8
+</header>
+
+<div class="contenedor">
+
+<div class="menu">
+
+<button onclick="mostrar('explicacion')">
+📄 Explicación
+</button>
+
+<button onclick="mostrar('imagenes')">
+🖼 Evidencias
+</button>
+
+</div>
+
+<div class="contenido">
+
+<div id="explicacion" class="seccion activa">
+
+<h2>Explicación</h2>
+
+<p>
+
+En esta práctica se analizan diferentes formas de utilizar los contadores en CSS, los cuales permiten numerar elementos de forma automática sin necesidad de escribir los números manualmente en el HTML.
+
+<br><br>
+
+<strong>Código 1: Contador lineal simple</strong><br>
+Se utiliza <strong>counter-reset</strong> para iniciar un contador y <strong>counter-increment</strong> para aumentarlo cada vez que aparece un elemento <strong>h2</strong>.
+
+<br><br>
+
+<strong>Código 2: Secciones y subsecciones dinámicas</strong><br>
+Se manejan dos contadores: uno principal y uno secundario, generando numeraciones como 1.1, 2.1, etc.
+
+<br><br>
+
+<strong>Código 3: Contadores anidados</strong><br>
+Se utiliza la función <strong>counters()</strong> para crear jerarquías automáticas como 1.1.1 o 2.3.1.
+
+<br><br>
+
+<strong>Conclusión:</strong> Los contadores en CSS permiten automatizar la numeración de contenido, haciendo el código más limpio, organizado y profesional.
+
+</p>
+
+</div>
+
+<div id="imagenes" class="seccion">
+
+<h2>Evidencias</h2>
+
+<img src="practica8.jpg">
+<img src="practica82.jpg">
+<img src="practica83.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+let secciones=document.querySelectorAll(".seccion");
+
+secciones.forEach(function(sec){
+
+sec.classList.remove("activa");
+
+});
+
+document.getElementById(id).classList.add("activa");
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Práctica 6</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#ececec;
+}
+
+header{
+background:#34495e;
+color:white;
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.contenedor{
+display:flex;
+width:90%;
+margin:30px auto;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.menu{
+width:230px;
+background:#2c3e50;
+padding:20px;
+}
+
+.menu button{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+background:#3d566e;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.menu button:hover{
+background:#5d7b99;
+}
+
+.contenido{
+flex:1;
+padding:30px;
+}
+
+.seccion{
+display:none;
+}
+
+.seccion.activa{
+display:block;
+}
+
+h2{
+margin-bottom:15px;
+border-bottom:2px solid #999;
+padding-bottom:8px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+text-align:justify;
+}
+
+ul{
+margin:20px 0 20px 30px;
+}
+
+li{
+font-size:18px;
+margin-bottom:10px;
+}
+
+img{
+width:90%;
+max-width:700px;
+display:block;
+margin:20px auto;
+border:1px solid #999;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+Práctica 6
+</header>
+
+<div class="contenedor">
+
+<div class="menu">
+
+<button onclick="mostrar('explicacion')">
+📄 Explicación
+</button>
+
+<button onclick="mostrar('imagenes')">
+🖼 Evidencias
+</button>
+
+</div>
+
+<div class="contenido">
+
+<div id="explicacion" class="seccion activa">
+
+<h2>Explicación</h2>
+
+<p>
+
+En esta práctica se integran los conocimientos adquiridos de HTML y CSS para construir una página web más completa, organizada y con una apariencia profesional.
+
+<br><br>
+
+Se utilizan encabezados para mostrar títulos y secciones importantes, enlaces mediante la etiqueta <strong>&lt;a&gt;</strong> para facilitar la navegación y la etiqueta <strong>&lt;img&gt;</strong> para incorporar imágenes dentro del contenido.
+
+<br><br>
+
+La estructura general de la página se divide en diferentes áreas como encabezado, menú de navegación, contenido principal, sección lateral y pie de página. El diseño visual es controlado mediante el archivo <strong>practica6.css</strong>, donde se definen colores, tamaños, márgenes, posiciones y la distribución de los elementos.
+
+<br><br>
+
+Esta práctica permite comprender cómo HTML proporciona la estructura del sitio mientras que CSS se encarga de mejorar su apariencia visual y organización.
+
+<br><br>
+
+<strong>Objetivo:</strong> Desarrollar una página web funcional y organizada mediante la integración de HTML y CSS, comprendiendo el papel que desempeña cada tecnología en la construcción de un sitio web.
+
+<br><br>
+
+<strong>Etiquetas y propiedades utilizadas:</strong>
+
+</p>
+
+<ul>
+
+<li><strong>&lt;header&gt;</strong> → Define el encabezado del sitio.</li>
+
+<li><strong>&lt;a&gt;</strong> → Crea enlaces de navegación.</li>
+
+<li><strong>&lt;img&gt;</strong> → Inserta imágenes.</li>
+
+<li><strong>&lt;div&gt;</strong> → Organiza el contenido en secciones.</li>
+
+<li><strong>&lt;footer&gt;</strong> → Representa el pie de página.</li>
+
+<li><strong>background</strong> → Define el fondo del sitio.</li>
+
+<li><strong>color</strong> → Cambia el color del texto.</li>
+
+<li><strong>margin</strong> → Controla el espacio exterior entre elementos.</li>
+
+<li><strong>padding</strong> → Agrega espacio interno.</li>
+
+<li><strong>display</strong> → Controla la distribución de los elementos.</li>
+
+</ul>
+
+<p>
+
+<strong>Conclusión:</strong> La integración de HTML y CSS permite desarrollar páginas web completas, organizadas y visualmente atractivas. Mientras HTML define la estructura y el contenido del sitio, CSS aporta el diseño y la presentación, logrando interfaces más profesionales, fáciles de mantener y con una mejor experiencia para el usuario.
+
+</p>
+
+</div>
+
+<div id="imagenes" class="seccion">
+
+<h2>Evidencias</h2>
+
+<img src="practica6.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+let secciones=document.querySelectorAll(".seccion");
+
+secciones.forEach(function(sec){
+
+sec.classList.remove("activa");
+
+});
+
+document.getElementById(id).classList.add("activa");
+
+}
+
+</script>
+
+</body>
+</html>

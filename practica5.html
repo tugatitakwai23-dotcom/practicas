@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Práctica 5</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#ececec;
+}
+
+header{
+background:#34495e;
+color:white;
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.contenedor{
+display:flex;
+width:90%;
+margin:30px auto;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.menu{
+width:230px;
+background:#2c3e50;
+padding:20px;
+}
+
+.menu button{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+background:#3d566e;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.menu button:hover{
+background:#5d7b99;
+}
+
+.contenido{
+flex:1;
+padding:30px;
+}
+
+.seccion{
+display:none;
+}
+
+.seccion.activa{
+display:block;
+}
+
+h2{
+margin-bottom:15px;
+border-bottom:2px solid #999;
+padding-bottom:8px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+text-align:justify;
+}
+
+ul{
+margin:20px 0 20px 30px;
+}
+
+li{
+font-size:18px;
+margin-bottom:10px;
+}
+
+img{
+width:90%;
+max-width:700px;
+display:block;
+margin:20px auto;
+border:1px solid #999;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+Práctica 5
+</header>
+
+<div class="contenedor">
+
+<div class="menu">
+
+<button onclick="mostrar('explicacion')">
+📄 Explicación
+</button>
+
+<button onclick="mostrar('imagenes')">
+🖼 Evidencias
+</button>
+
+</div>
+
+<div class="contenido">
+
+<div id="explicacion" class="seccion activa">
+
+<h2>Explicación</h2>
+
+<p>
+
+En esta práctica se introduce el uso de las hojas de estilo en cascada (CSS) mediante el archivo <strong>practica5.css</strong>. CSS permite separar el contenido HTML del diseño visual de la página, facilitando su mantenimiento, organización y personalización.
+
+<br><br>
+
+Se utilizan diferentes selectores para aplicar estilos a los elementos HTML y modificar propiedades como <strong>color</strong> para cambiar el color del texto, <strong>background-color</strong> para establecer colores de fondo, <strong>font-size</strong> para ajustar el tamaño de la letra y <strong>font-family</strong> para cambiar el tipo de fuente.
+
+<br><br>
+
+También se emplean propiedades como <strong>margin</strong> y <strong>padding</strong> para controlar los espacios entre los diferentes elementos de la página. Además, se implementa un menú de navegación utilizando las etiquetas <strong>&lt;ul&gt;</strong>, <strong>&lt;li&gt;</strong> y <strong>&lt;a&gt;</strong>, permitiendo acceder a distintas secciones del sitio web.
+
+<br><br>
+
+<strong>Objetivo:</strong> Aprender a mejorar la apariencia, organización y presentación visual de una página web mediante el uso de hojas de estilo CSS, aplicando diferentes propiedades y selectores.
+
+<br><br>
+
+<strong>Propiedades y etiquetas utilizadas:</strong>
+
+</p>
+
+<ul>
+
+<li><strong>color</strong> → Cambia el color del texto.</li>
+
+<li><strong>background-color</strong> → Define el color de fondo.</li>
+
+<li><strong>font-size</strong> → Modifica el tamaño de la letra.</li>
+
+<li><strong>font-family</strong> → Cambia el tipo de fuente.</li>
+
+<li><strong>margin</strong> → Agrega espacio exterior entre elementos.</li>
+
+<li><strong>padding</strong> → Agrega espacio interior en los elementos.</li>
+
+<li><strong>&lt;ul&gt;</strong> → Crea listas para el menú.</li>
+
+<li><strong>&lt;li&gt;</strong> → Define cada elemento del menú.</li>
+
+<li><strong>&lt;a&gt;</strong> → Crea enlaces de navegación.</li>
+
+</ul>
+
+<p>
+
+<strong>Conclusión:</strong> El uso de CSS permite mejorar significativamente la apariencia de una página web sin modificar su estructura HTML. Gracias a las hojas de estilo es posible crear sitios más atractivos, organizados y fáciles de mantener, logrando una mejor experiencia para el usuario y una mayor flexibilidad en el diseño.
+
+</p>
+
+</div>
+
+<div id="imagenes" class="seccion">
+
+<h2>Evidencias</h2>
+
+<img src="practica5.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+let secciones=document.querySelectorAll(".seccion");
+
+secciones.forEach(function(sec){
+
+sec.classList.remove("activa");
+
+});
+
+document.getElementById(id).classList.add("activa");
+
+}
+
+</script>
+
+</body>
+</html>

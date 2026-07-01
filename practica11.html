@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Práctica 11</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#ececec;
+}
+
+header{
+background:#34495e;
+color:white;
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.contenedor{
+display:flex;
+width:90%;
+margin:30px auto;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.menu{
+width:230px;
+background:#2c3e50;
+padding:20px;
+}
+
+.menu button{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+background:#3d566e;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.menu button:hover{
+background:#5d7b99;
+}
+
+.contenido{
+flex:1;
+padding:30px;
+}
+
+.seccion{
+display:none;
+}
+
+.seccion.activa{
+display:block;
+}
+
+h2{
+margin-bottom:15px;
+border-bottom:2px solid #999;
+padding-bottom:8px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+text-align:justify;
+}
+
+img{
+width:90%;
+max-width:700px;
+display:block;
+margin:20px auto;
+border:1px solid #999;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+Práctica 11
+</header>
+
+<div class="contenedor">
+
+<div class="menu">
+
+<button onclick="mostrar('explicacion')">
+📄 Explicación
+</button>
+
+<button onclick="mostrar('imagenes')">
+🖼 Evidencias
+</button>
+
+</div>
+
+<div class="contenido">
+
+<div id="explicacion" class="seccion activa">
+
+<h2>Explicación</h2>
+
+<p>
+
+En esta práctica se estudia el uso de los contadores en CSS para crear numeraciones automáticas en elementos HTML, como títulos y listas ordenadas, sin necesidad de escribir los números manualmente.
+
+<br><br>
+
+<strong>1. Contador básico en CSS</strong><br>
+Se utiliza <strong>counter-reset</strong> para iniciar un contador y <strong>counter-increment</strong> en <strong>h2</strong> para generar numeración automática como "Sección 1, Sección 2...".
+
+<br><br>
+
+<strong>2. Secciones y subsecciones</strong><br>
+Se manejan dos contadores: uno para secciones (<strong>h1</strong>) y otro para subsecciones (<strong>h2</strong>), generando formatos como 1.1, 1.2, 2.1, etc.
+
+<br><br>
+
+<strong>3. Listas anidadas</strong><br>
+Se usa <strong>counters()</strong> para generar numeración jerárquica en listas ordenadas, permitiendo estructuras como 1.1.1 o 2.3.1 automáticamente.
+
+<br><br>
+
+<strong>Conclusión:</strong> El uso de contadores en CSS permite automatizar la numeración de contenido, lo que facilita la organización de estructuras complejas como títulos y listas anidadas, haciendo el código más limpio y eficiente.
+
+</p>
+
+</div>
+
+<div id="imagenes" class="seccion">
+
+<h2>Evidencias</h2>
+
+<img src="practica11.jpg">
+<img src="practica111.jpg">
+<img src="practica112.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+let secciones=document.querySelectorAll(".seccion");
+
+secciones.forEach(function(sec){
+
+sec.classList.remove("activa");
+
+});
+
+document.getElementById(id).classList.add("activa");
+
+}
+
+</script>
+
+</body>
+</html>

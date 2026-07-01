@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Práctica 15</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#ececec;
+}
+
+header{
+background:#34495e;
+color:white;
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.contenedor{
+display:flex;
+width:90%;
+margin:30px auto;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.menu{
+width:230px;
+background:#2c3e50;
+padding:20px;
+}
+
+.menu button{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+background:#3d566e;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.menu button:hover{
+background:#5d7b99;
+}
+
+.contenido{
+flex:1;
+padding:30px;
+}
+
+.seccion{
+display:none;
+}
+
+.seccion.activa{
+display:block;
+}
+
+h2{
+margin-bottom:15px;
+border-bottom:2px solid #999;
+padding-bottom:8px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+text-align:justify;
+}
+
+img{
+width:90%;
+max-width:700px;
+display:block;
+margin:20px auto;
+border:1px solid #999;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+Práctica 15
+</header>
+
+<div class="contenedor">
+
+<div class="menu">
+
+<button onclick="mostrar('explicacion')">
+📄 Explicación
+</button>
+
+<button onclick="mostrar('imagenes')">
+🖼 Evidencias
+</button>
+
+</div>
+
+<div class="contenido">
+
+<div id="explicacion" class="seccion activa">
+
+<h2>Explicación</h2>
+
+<p>
+
+En esta práctica se desarrolla un sistema completo de autenticación de usuarios utilizando <strong>PHP</strong> y <strong>MySQL</strong>. El sistema permite que un usuario pueda iniciar sesión, mantener su información activa mediante sesiones y visualizar un perfil personalizado con sus datos almacenados.
+
+<br><br>
+
+Este tipo de sistemas es la base de la mayoría de aplicaciones web modernas, ya que permite controlar el acceso a usuarios y manejar información de forma segura y organizada.
+
+<br><br>
+
+<strong>Funcionamiento del sistema</strong><br>
+
+El sistema utiliza <strong>PHP con sesiones (session_start)</strong> para guardar la información del usuario cuando inicia sesión. Estos datos se almacenan temporalmente en el servidor mientras la sesión está activa.
+
+<br><br>
+
+Cuando el usuario introduce sus datos en el formulario de login, el sistema los compara con los registros de la base de datos. Si son correctos, se crea una sesión con la información del usuario.
+
+<br><br>
+
+Después del inicio de sesión, el sistema redirige al perfil, donde se muestran datos como nombre, correo, tipo de usuario y estadísticas básicas como pedidos o actividad.
+
+<br><br>
+
+También se incluye la función de cerrar sesión, la cual elimina los datos de la sesión y regresa al estado inicial del sistema.
+
+<br><br>
+
+<strong>Conexión a base de datos</strong><br>
+
+La base de datos es fundamental en este sistema, ya que almacena la información de los usuarios registrados. PHP se conecta a MySQL para consultar y validar los datos ingresados en el login.
+
+<br><br>
+
+Esta conexión permite que el sistema sea dinámico, es decir, que los datos no estén fijos en el código, sino que puedan cambiar según los usuarios registrados.
+
+<br><br>
+
+<strong>Conclusión:</strong> Esta práctica permite comprender cómo funciona un sistema real de autenticación en aplicaciones web, integrando HTML, CSS, PHP y bases de datos. Además, se aprende cómo gestionar sesiones, proteger la información del usuario y mostrar contenido dinámico dependiendo del estado de inicio de sesión, constituyendo una base sólida para desarrollar sistemas web más avanzados.
+
+</p>
+
+</div>
+
+<div id="imagenes" class="seccion">
+
+<h2>Evidencias</h2>
+
+<img src="practica151.jpg">
+<img src="practica152.jpg">
+<img src="practica153.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+let secciones=document.querySelectorAll(".seccion");
+
+secciones.forEach(function(sec){
+
+sec.classList.remove("activa");
+
+});
+
+document.getElementById(id).classList.add("activa");
+
+}
+
+</script>
+
+</body>
+</html>

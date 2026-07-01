@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Práctica 12</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#ececec;
+}
+
+header{
+background:#34495e;
+color:white;
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.contenedor{
+display:flex;
+width:90%;
+margin:30px auto;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.menu{
+width:230px;
+background:#2c3e50;
+padding:20px;
+}
+
+.menu button{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+background:#3d566e;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.menu button:hover{
+background:#5d7b99;
+}
+
+.contenido{
+flex:1;
+padding:30px;
+}
+
+.seccion{
+display:none;
+}
+
+.seccion.activa{
+display:block;
+}
+
+h2{
+margin-bottom:15px;
+border-bottom:2px solid #999;
+padding-bottom:8px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+text-align:justify;
+}
+
+img{
+width:90%;
+max-width:700px;
+display:block;
+margin:20px auto;
+border:1px solid #999;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+Práctica 12
+</header>
+
+<div class="contenedor">
+
+<div class="menu">
+
+<button onclick="mostrar('explicacion')">
+📄 Explicación
+</button>
+
+<button onclick="mostrar('imagenes')">
+🖼 Evidencias
+</button>
+
+</div>
+
+<div class="contenido">
+
+<div id="explicacion" class="seccion activa">
+
+<h2>Explicación</h2>
+
+<p>
+
+En esta práctica se realiza la creación de una tabla en MySQL llamada <strong>usuarios</strong>, la cual permite almacenar información básica como nombre, domicilio, correo electrónico y contraseña, además de la fecha de registro.
+
+<br><br>
+
+<strong>Creación de la tabla usuarios</strong><br>
+Se utiliza el comando <strong>CREATE TABLE</strong> para definir una estructura en la base de datos donde se almacenará la información de los usuarios.
+
+<br><br>
+
+<strong>Campos de la tabla:</strong><br>
+- <strong>id_usuario</strong>: Identificador único de cada usuario, autoincremental.<br>
+- <strong>nombre</strong>: Almacena el nombre del usuario.<br>
+- <strong>domicilio</strong>: Dirección del usuario.<br>
+- <strong>correo</strong>: Correo electrónico.<br>
+- <strong>contraseña</strong>: Almacena la contraseña en formato seguro.<br>
+- <strong>fecha_registro</strong>: Guarda automáticamente la fecha de creación del registro.
+
+<br><br>
+
+<strong>Llave primaria:</strong><br>
+El campo <strong>id_usuario</strong> es la clave primaria, lo que significa que identifica de manera única cada registro dentro de la tabla.
+
+<br><br>
+
+<strong>Conclusión:</strong> La creación de tablas en MySQL es fundamental para estructurar una base de datos correctamente. En este caso, la tabla <strong>usuarios</strong> permite almacenar información organizada y lista para ser utilizada en sistemas web o aplicaciones.
+
+</p>
+
+</div>
+
+<div id="imagenes" class="seccion">
+
+<h2>Evidencias</h2>
+
+<img src="practica121.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+let secciones=document.querySelectorAll(".seccion");
+
+secciones.forEach(function(sec){
+
+sec.classList.remove("activa");
+
+});
+
+document.getElementById(id).classList.add("activa");
+
+}
+
+</script>
+
+</body>
+</html>

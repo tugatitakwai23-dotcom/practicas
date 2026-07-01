@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Inicio</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    font-family:Arial, sans-serif;
+    color:white;
+    text-align:center;
+
+    background-image:url("Conalep.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    position:relative;
+}
+
+/* overlay para que no se vea vacío */
+body::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.45);
+    z-index:0;
+}
+
+/* BARRA SUPERIOR */
+.marquesina{
+    position:relative;
+    z-index:1;
+    background:rgba(0,0,0,0.75);
+    padding:14px;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+    box-shadow:0 4px 10px rgba(0,0,0,.4);
+}
+
+/* CONTENEDOR PRINCIPAL */
+.info{
+    position:relative;
+    z-index:1;
+    margin-top:140px;
+    background:rgba(0,0,0,0.70);
+    display:inline-block;
+    padding:35px 45px;
+    border-radius:20px;
+    font-size:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.5);
+    backdrop-filter:blur(6px);
+    transition:.3s;
+}
+
+.info:hover{
+    transform:translateY(-5px);
+}
+
+/* TITULO */
+.info h1{
+    margin-bottom:12px;
+    font-size:28px;
+    color:#ffffff;
+}
+
+/* TEXTO */
+.info p{
+    margin:6px 0;
+    font-size:18px;
+    color:#e5e7eb;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="marquesina">
+<marquee>Practicas de DEWE</marquee>
+</div>
+
+<div class="info">
+
+    <h1>Karen Vianey García Tiburcio</h1>
+
+    <p>Carrera: Informática</p>
+    <p>Grupo: 604</p>
+
+</div>
+
+</body>
+</html>

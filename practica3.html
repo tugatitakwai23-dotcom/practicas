@@ -1,0 +1,231 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Práctica 3</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#ececec;
+}
+
+header{
+background:#34495e;
+color:white;
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.contenedor{
+display:flex;
+width:90%;
+margin:30px auto;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.menu{
+width:230px;
+background:#2c3e50;
+padding:20px;
+}
+
+.menu button{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+background:#3d566e;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.menu button:hover{
+background:#5d7b99;
+}
+
+.contenido{
+flex:1;
+padding:30px;
+}
+
+.seccion{
+display:none;
+}
+
+.seccion.activa{
+display:block;
+}
+
+h2{
+margin-bottom:15px;
+border-bottom:2px solid #999;
+padding-bottom:8px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+text-align:justify;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin:20px 0;
+}
+
+th,td{
+border:1px solid #999;
+padding:12px;
+text-align:left;
+}
+
+th{
+background:#34495e;
+color:white;
+}
+
+img{
+width:90%;
+max-width:700px;
+display:block;
+margin:20px auto;
+border:1px solid #999;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+Práctica 3
+</header>
+
+<div class="contenedor">
+
+<div class="menu">
+
+<button onclick="mostrar('explicacion')">
+📄 Explicación
+</button>
+
+<button onclick="mostrar('imagenes')">
+🖼 Evidencias
+</button>
+
+</div>
+
+<div class="contenido">
+
+<div id="explicacion" class="seccion activa">
+
+<h2>Explicación</h2>
+
+<p>
+
+En esta práctica se aprende a crear tablas utilizando HTML para organizar información en filas y columnas. Las tablas son una herramienta muy útil cuando se desea mostrar datos de manera estructurada y facilitar su interpretación.
+
+<br><br>
+
+La estructura principal se crea mediante la etiqueta <strong>&lt;table&gt;</strong>, la cual contiene todos los elementos de la tabla.
+
+<br><br>
+
+Las filas se generan utilizando la etiqueta <strong>&lt;tr&gt;</strong>, mientras que las celdas donde se almacena la información se crean mediante la etiqueta <strong>&lt;td&gt;</strong>. Para los encabezados se utiliza la etiqueta <strong>&lt;th&gt;</strong>, la cual permite destacar la información principal de cada columna.
+
+<br><br>
+
+Además, pueden emplearse atributos como <strong>border</strong> para agregar bordes y mejorar la presentación de los datos. También es posible crear tablas simples y tablas más complejas para organizar información de diferentes maneras.
+
+<br><br>
+
+<strong>Objetivo:</strong> Comprender la estructura y funcionamiento de las tablas en HTML para organizar datos de manera clara, ordenada y profesional dentro de una página web.
+
+</p>
+
+<table>
+
+<tr>
+<th>Etiqueta</th>
+<th>Función</th>
+</tr>
+
+<tr>
+<td>&lt;table&gt;</td>
+<td>Define la tabla completa.</td>
+</tr>
+
+<tr>
+<td>&lt;tr&gt;</td>
+<td>Crea una fila.</td>
+</tr>
+
+<tr>
+<td>&lt;th&gt;</td>
+<td>Crea un encabezado para una columna.</td>
+</tr>
+
+<tr>
+<td>&lt;td&gt;</td>
+<td>Contiene los datos de cada celda.</td>
+</tr>
+
+<tr>
+<td>border</td>
+<td>Agrega un borde visible a la tabla.</td>
+</tr>
+
+</table>
+
+<p>
+
+<strong>Conclusión:</strong> Las tablas permiten organizar grandes cantidades de información de forma clara y ordenada. Gracias a las etiquetas propias de HTML es posible crear estructuras fáciles de interpretar por los usuarios, mejorando la presentación de datos y facilitando la lectura dentro de cualquier sitio web.
+
+</p>
+
+</div>
+
+<div id="imagenes" class="seccion">
+
+<h2>Evidencias</h2>
+
+<img src="practica3.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+let secciones=document.querySelectorAll(".seccion");
+
+secciones.forEach(function(sec){
+sec.classList.remove("activa");
+});
+
+document.getElementById(id).classList.add("activa");
+
+}
+
+</script>
+
+</body>
+</html>

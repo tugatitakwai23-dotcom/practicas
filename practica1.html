@@ -1,0 +1,186 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Práctica 1</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#ececec;
+}
+
+header{
+background:#34495e;
+color:white;
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.contenedor{
+display:flex;
+width:90%;
+margin:30px auto;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.menu{
+width:230px;
+background:#2c3e50;
+padding:20px;
+}
+
+.menu button{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+background:#3d566e;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.menu button:hover{
+background:#5d7b99;
+}
+
+.contenido{
+flex:1;
+padding:30px;
+}
+
+.seccion{
+display:none;
+}
+
+.seccion.activa{
+display:block;
+}
+
+h2{
+margin-bottom:15px;
+border-bottom:2px solid #999;
+padding-bottom:8px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+text-align:justify;
+}
+
+img{
+width:90%;
+max-width:700px;
+display:block;
+margin:20px auto;
+border:1px solid #999;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+Práctica 1
+</header>
+
+<div class="contenedor">
+
+<div class="menu">
+
+<button onclick="mostrar('explicacion')">
+📄 Explicación
+</button>
+
+<button onclick="mostrar('imagenes')">
+🖼 Evidencias
+</button>
+
+</div>
+
+<div class="contenido">
+
+<div id="explicacion" class="seccion activa">
+
+<h2>Explicación</h2>
+
+<p>
+
+En esta práctica se estudian las etiquetas básicas de HTML que permiten construir la estructura inicial de una página web. Se utilizan las etiquetas <strong>h1, h2, h3, h4, h5 y h6</strong> para crear títulos de distintos tamaños e importancia dentro del documento.
+
+<br><br>
+
+También se emplea la etiqueta <strong>p</strong> para crear párrafos y organizar la información de manera clara.
+
+<br><br>
+
+Para modificar la apariencia del texto se utiliza la etiqueta <strong>font</strong>, permitiendo cambiar el tamaño, color y tipo de letra.
+
+<br><br>
+
+La etiqueta <strong>a</strong> se utiliza para crear enlaces que pueden dirigir al usuario hacia otras páginas web, archivos locales o diferentes secciones dentro de la misma página. Además, se utilizan anclas mediante el atributo <strong>name</strong> para facilitar la navegación interna.
+
+<br><br>
+
+La etiqueta <strong>img</strong> permite insertar imágenes en la página web. Mediante atributos como <strong>src</strong>, <strong>width</strong>, <strong>height</strong> y <strong>alt</strong> se puede definir la ubicación, tamaño y descripción de cada imagen.
+
+<br><br>
+
+<strong>Objetivo:</strong> Comprender el funcionamiento de las principales etiquetas de HTML y aprender cómo contribuyen a la estructura, organización y presentación visual de una página web.
+
+<br><br>
+
+<strong>Conclusión:</strong> Las etiquetas básicas de HTML constituyen la base para el desarrollo de cualquier sitio web. Gracias a ellas es posible organizar correctamente la información, insertar imágenes, crear enlaces y estructurar el contenido de manera clara y ordenada. Dominar estas etiquetas representa el primer paso para crear páginas web funcionales y con una presentación profesional.
+
+</p>
+
+</div>
+
+<div id="imagenes" class="seccion">
+
+<h2>Evidencias</h2>
+
+<img src="practica1.jpg">
+<img src="practica12.jpg">
+<img src="practica13.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+let secciones=document.querySelectorAll(".seccion");
+
+secciones.forEach(function(sec){
+
+sec.classList.remove("activa");
+
+});
+
+document.getElementById(id).classList.add("activa");
+
+}
+
+</script>
+
+</body>
+</html>

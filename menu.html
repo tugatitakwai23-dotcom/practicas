@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Menú de Prácticas</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#eff6ff,#dbeafe);
+}
+
+/* Encabezado */
+
+header{
+background:linear-gradient(135deg,#1d4ed8,#1e3a8a);
+color:white;
+padding:22px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+/* Contenedor */
+
+.contenedor{
+display:flex;
+width:92%;
+margin:30px auto;
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+min-height:700px;
+}
+
+/* Menú */
+
+.menu{
+width:250px;
+background:#1e3a8a;
+padding:20px;
+overflow-y:auto;
+}
+
+.menu a{
+display:block;
+padding:12px 15px;
+margin-bottom:10px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:8px;
+transition:.3s;
+font-size:16px;
+}
+
+.menu a:hover{
+background:#3b82f6;
+transform:translateX(5px);
+}
+
+/* Botón regresar */
+
+.menu a:last-child{
+margin-top:25px;
+background:#64748b;
+}
+
+.menu a:last-child:hover{
+background:#475569;
+}
+
+/* Contenido */
+
+.contenido{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+text-align:center;
+background:white;
+}
+
+.contenido h2{
+font-size:34px;
+color:#1d4ed8;
+margin-bottom:20px;
+}
+
+.contenido p{
+font-size:18px;
+color:#555;
+line-height:1.8;
+max-width:700px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.contenedor{
+flex-direction:column;
+}
+
+.menu{
+width:100%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<div class="menu">
+
+<a href="practica1.html" target="contenido">📄 Práctica 1</a>
+<a href="practica2.html" target="contenido">📄 Práctica 2</a>
+<a href="practica3.html" target="contenido">📄 Práctica 3</a>
+<a href="practica4.html" target="contenido">📄 Práctica 4</a>
+<a href="practica5.html" target="contenido">📄 Práctica 5</a>
+<a href="practica6.html" target="contenido">📄 Práctica 6</a>
+<a href="practica7.html" target="contenido">📄 Práctica 7</a>
+<a href="practica8.html" target="contenido">📄 Práctica 8</a>
+<a href="practica9.html" target="contenido">📄 Práctica 9</a>
+<a href="practica10.html" target="contenido">📄 Práctica 10</a>
+<a href="practica11.html" target="contenido">📄 Práctica 11</a>
+<a href="practica12.html" target="contenido">📄 Práctica 12</a>
+<a href="practica13.html" target="contenido">📄 Práctica 13</a>
+<a href="practica14.html" target="contenido">📄 Práctica 14</a>
+<a href="practica15.html" target="contenido">📄 Práctica 15</a>
+
+<a href="inicio.html" target="contenido">⬅ Regresar</a>
+
+</div>
+
+<div class="contenido">
+
+<div>
+
+<h2>Portafolio de Prácticas</h2>
+
+<p>
+Selecciona una práctica del menú de la izquierda para visualizar su explicación y sus evidencias.
+Todas las prácticas mantienen un diseño uniforme con los mismos colores para ofrecer una navegación sencilla y agradable.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
